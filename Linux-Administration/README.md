@@ -1,5 +1,9 @@
 # Linux Server Administration – RHEL 7
 
+## Architecture diagram
+
+See the [Linux services diagram](./diagrams/linux-services.md).
+
 ## Project overview
 
 Configured and administered a RHEL 7 Linux environment, carrying out common server administration tasks and setting up essential network services. The work covers package management, user access, file sharing, web hosting, and service troubleshooting.
