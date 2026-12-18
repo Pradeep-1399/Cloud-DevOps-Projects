@@ -31,11 +31,5 @@ This repository documents my hands-on practice, technical labs, and ongoing lear
 | Kubernetes and EKS | [Kubernetes-EKS-Fundamentals](./Kubernetes-EKS-Fundamentals/) | Fundamentals / ongoing learning |
 | Google Cloud | [GCP-Fundamentals](./GCP-Fundamentals/) | Self-learning |
 
-## Repository guidelines
-
-- Add actual configuration files, commands, diagrams, screenshots, and lessons learned as labs are completed.
-- Identify learning exercises and planned implementations honestly; do not present them as completed production deployments.
-- Never commit passwords, access keys, tokens, private keys, or other secrets.
-
 ---
 Maintained as a learning and project portfolio for entry-level Cloud, Linux, Networking, and DevOps opportunities.
