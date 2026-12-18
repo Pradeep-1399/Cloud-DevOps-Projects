@@ -1,0 +1,7 @@
+# Example inventory. Replace the host and user with your own lab values.
+[web]
+web01 ansible_host=192.0.2.10 ansible_user=YOUR_SSH_USER
+
+[web:vars]
+ansible_become=true
+ansible_python_interpreter=/usr/bin/python3
