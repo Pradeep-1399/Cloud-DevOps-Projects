@@ -1,0 +1,46 @@
+/*
+ * Reference Jenkinsfile for a GitHub + Ansible webpage deployment.
+ * Configure the agent, repository, credentials, inventory and playbook
+ * for your own Jenkins environment before running this pipeline.
+ */
+pipeline {
+    agent any
+
+    options {
+        timestamps()
+    }
+
+    stages {
+        stage('Checkout') {
+            steps {
+                checkout scm
+            }
+        }
+
+        stage('Validate source') {
+            steps {
+                sh 'test -f index.html'
+            }
+        }
+
+        stage('Deploy with Ansible') {
+            steps {
+                sh '''
+                    ansible-playbook                       -i ansible/inventory.ini                       ansible/deploy-web.yml
+                '''
+            }
+        }
+    }
+
+    post {
+        success {
+            echo 'Webpage deployment pipeline completed successfully.'
+        }
+        failure {
+            echo 'Pipeline failed. Review the console output.'
+        }
+        always {
+            echo 'Pipeline execution finished.'
+        }
+    }
+}
