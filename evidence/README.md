@@ -1,29 +1,34 @@
-# Project evidence and screenshots
+# Project Architecture and Technical Artifacts
 
-This repository includes architecture diagrams and reference configuration files to make the project workflows easier to review.
+This directory brings together the technical documentation and configuration assets that support the Cloud & DevOps project portfolio.
 
-## What is included
+## Architecture and workflow documentation
 
-- Mermaid architecture and workflow diagrams in the relevant project folders.
-- A Jenkins pipeline example and Ansible deployment playbook.
-- Terraform AWS configuration examples.
-- Kubernetes Deployment and Service manifests.
+Each project folder contains its corresponding architecture or workflow diagram:
 
-## Authentic execution evidence
+- Linux server services and administration architecture
+- CCNA home automation network topology
+- Jenkins, GitHub, and Ansible deployment workflow
+- Terraform and Ansible infrastructure automation workflow
+- AWS highly available web application architecture
+- Microsoft Azure infrastructure architecture
+- Kubernetes and Amazon EKS deployment architecture
+- Google Cloud infrastructure and GKE architecture
 
-No original screenshots were supplied, so this repository does **not** claim to contain screenshots of actual terminal output, cloud consoles, Jenkins builds, or Packet Tracer sessions. The diagrams are documentation illustrations, and the configuration files are reference examples. They should not be represented as captured execution proof.
+## Configuration assets
 
-To complete the evidence set, add your own screenshots when available:
+The repository includes implementation-oriented configuration examples and deployment manifests:
 
-| Project | Useful original screenshot |
-|---|---|
-| Linux administration | RHEL terminal showing service status, package installation, NFS/FTP/HTTP validation |
-| CCNA Packet Tracer | Your actual Packet Tracer topology and successful connectivity test |
-| Jenkins + Ansible | Jenkins pipeline stage/build success and the deployed webpage in a browser |
-| Terraform + Ansible | Terraform plan/apply output and Ansible play recap |
-| AWS | VPC/subnet layout, target group health, Auto Scaling instances, and application URL |
-| Azure | Resource Group, VNet/NSG, VM, and hosted application |
-| Kubernetes/EKS | kubectl get pods/services and successful rollout |
-| Google Cloud | GKE workloads, Compute Engine resources, and Cloud Logging/Monitoring |
+- Jenkins pipeline definition using a Jenkinsfile
+- Ansible inventory and webpage deployment playbook
+- Terraform AWS provider, infrastructure resources, variables, and outputs
+- Kubernetes Deployment and Service manifests
+- Sample webpage used in the CI/CD deployment workflow
 
-Before uploading screenshots, hide account IDs, public IPs, email addresses, access keys, tokens, passwords, and other private information.
+## Technical presentation
+
+The diagrams explain the major components and flow of each solution. Configuration files illustrate how the relevant tools are structured and integrated. Together, these assets provide a concise technical view of the architecture, automation approach, and deployment components used across the projects.
+
+## Security practices
+
+Credentials, access keys, tokens, passwords, and private account information are not included in the repository. Environment-specific values are represented through configurable variables and example settings.
