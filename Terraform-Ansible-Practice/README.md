@@ -2,37 +2,23 @@
 
 ## Project overview
 
-Automated cloud infrastructure provisioning and Linux configuration by combining Terraform Infrastructure as Code (IaC) with Ansible configuration management. Terraform defines the infrastructure resources, while Ansible handles host configuration and application setup.
-
-## Technologies
-
-Terraform · AWS Provider · Ansible · Linux · Git
-
-## Terraform implementation
-
-- Installed and configured Terraform and defined the AWS provider.
-- Created reusable configuration using resources, variables, and outputs.
-- Defined AWS infrastructure components, including networking, EC2 instances, and security groups.
-- Executed the infrastructure lifecycle with terraform init, terraform plan, terraform apply, and terraform destroy.
-- Reviewed outputs and validated provisioned resources.
-
-## Ansible implementation
-
-- Configured Ansible and prepared inventory files for managed hosts.
-- Used ad-hoc commands to perform administration tasks.
-- Created playbooks with variables and reusable roles.
-- Automated Linux package installation and service configuration.
-- Connected Ansible configuration tasks with the provisioned Linux environment.
+Automated cloud infrastructure provisioning and Linux configuration by combining Terraform Infrastructure as Code (IaC) with Ansible configuration management.
 
 ## Workflow
 
-1. Define infrastructure in Terraform configuration files.
-2. Initialize the working directory and review the execution plan.
-3. Provision the required AWS resources.
-4. Configure managed hosts through Ansible inventories and playbooks.
-5. Validate the configuration and clean up resources when required.
+See the [Terraform–Ansible workflow diagram](./diagrams/infrastructure-workflow.md).
 
-## Outcome
+## Repository evidence and reference files
 
-Applied Infrastructure as Code and configuration management to reduce repetitive manual setup and make infrastructure provisioning and Linux configuration repeatable.
+- [Terraform AWS example](./main.tf.example)
+- [Terraform variables](./variables.tf.example)
+- [Terraform outputs](./outputs.tf.example)
+- [Ansible Linux configuration playbook](./ansible/playbook.yml)
 
+The Terraform example creates a VPC, subnet, and security group. The Ansible playbook installs and starts Apache on a managed Linux host.
+
+> **Important:** These are reference configuration files prepared for documentation. Review AWS account settings, region, network ranges, SSH access, inventory, and security rules before applying. The example does not create an EC2 instance or an Internet Gateway/route, and is not a complete publicly reachable web deployment by itself. It is not a substitute for original execution logs or screenshots.
+
+## Key skills demonstrated
+
+Terraform provider configuration, resources, variables, outputs, infrastructure lifecycle commands, Ansible inventories, playbooks, Linux package management, and service configuration.
