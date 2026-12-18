@@ -1,5 +1,9 @@
 # CCNA – Home Automation Network Simulation
 
+## Network topology diagram
+
+See the [home automation network diagram](./diagrams/network-topology.md). It is a conceptual illustration; use your Packet Tracer file for exact topology evidence.
+
 ## Project overview
 
 Designed and configured a home automation network simulation in Cisco Packet Tracer. The lab applies core networking concepts to connect network devices and validate communication across the simulated environment.
