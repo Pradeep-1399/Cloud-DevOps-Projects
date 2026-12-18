@@ -1,5 +1,9 @@
 # AWS – Highly Available Web Application Deployment
 
+## Architecture diagram
+
+See the [AWS web application architecture](./diagrams/aws-web-architecture.md).
+
 ## Project overview
 
 Designed and implemented a highly available web application infrastructure on AWS using a custom VPC, multi-AZ subnet architecture, EC2 instances, an Application Load Balancer, and Auto Scaling. Supporting services provide access control, storage, and monitoring.
