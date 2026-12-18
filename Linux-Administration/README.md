@@ -1,50 +1,49 @@
 # Linux Server Administration – RHEL 7
 
-## Architecture diagram
-
-See the [Linux services diagram](./diagrams/linux-services.md).
-
 ## Project overview
 
-Configured and administered a RHEL 7 Linux environment, carrying out common server administration tasks and setting up essential network services. The work covers package management, user access, file sharing, web hosting, and service troubleshooting.
+Configured and administered a RHEL 7 Linux environment, implementing essential server administration tasks and network services. The project covers package management, user access, file sharing, web hosting, remote administration, and service troubleshooting.
+
+## Architecture
+
+See the [Linux services architecture](./diagrams/linux-services.md).
 
 ## Technologies
 
-RHEL 7 · YUM · FTP · NFS · HTTP Server · SSH · Linux permissions
+RHEL 7 · YUM · FTP · NFS · HTTP Server · SSH · Linux permissions · Bash
 
 ## Implementation
 
-### 1. System setup and package management
-- Worked with the RHEL 7 environment and performed basic system configuration.
-- Used YUM to search, install, update, and manage required software packages.
+### System setup and package management
+- Installed and configured the RHEL 7 environment.
+- Used YUM to search, install, update, and manage software packages.
 - Verified package installation and service availability.
 
-### 2. User and access administration
+### User and access administration
 - Created and managed Linux users and groups.
 - Configured file and directory ownership and permissions.
-- Practised privileged administration using sudo.
+- Applied privileged administration through sudo.
 
-### 3. FTP service configuration
+### FTP service configuration
 - Installed and configured FTP service components.
-- Set up service access and checked connectivity.
-- Verified file transfer access according to the configured permissions.
+- Configured service access and file-transfer permissions.
+- Validated FTP service connectivity and file access.
 
-### 4. NFS file sharing
+### NFS file sharing
 - Installed and configured NFS services.
-- Set up shared directory exports and client-side mounting.
-- Validated access to shared files across the network.
+- Configured shared directory exports and client-side mounts.
+- Validated access to shared directories across the network.
 
-### 5. HTTP server hosting
+### HTTP server hosting
 - Installed and configured the HTTP server.
-- Published a sample webpage from the server document root.
-- Checked service status and tested browser connectivity.
+- Hosted a webpage from the server document root.
+- Checked service status and browser connectivity.
 
-### 6. System administration and troubleshooting
-- Used SSH for remote access.
-- Checked running processes and service status.
-- Reviewed logs and investigated basic service and connectivity issues.
+### System administration and troubleshooting
+- Used SSH for remote server access.
+- Monitored running processes and service status.
+- Reviewed logs and resolved basic service and connectivity issues.
 
-## Outcome
+## Project outcome
 
-Established practical experience with Linux server administration, package management, user permissions, FTP, NFS, HTTP hosting, and troubleshooting.
-
+Implemented core Linux server administration tasks covering package management, access control, FTP, NFS, HTTP hosting, remote administration, and troubleshooting.
