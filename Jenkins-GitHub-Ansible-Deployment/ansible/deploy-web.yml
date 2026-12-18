@@ -27,7 +27,7 @@
 
     - name: Copy project webpage
       ansible.builtin.copy:
-        src: ../index.html
+        src: index.html
         dest: "{{ web_root }}/index.html"
         mode: "0644"
 
