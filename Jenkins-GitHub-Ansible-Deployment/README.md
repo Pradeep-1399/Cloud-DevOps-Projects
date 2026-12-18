@@ -2,30 +2,27 @@
 
 ## Project overview
 
-Implemented an automated webpage deployment workflow integrating GitHub, Jenkins, Groovy pipeline scripting, and Ansible. The workflow connects source-code version control with pipeline execution and automated deployment tasks.
+Implemented an automated webpage deployment workflow integrating GitHub, Jenkins, Groovy pipeline scripting, and Ansible.
 
-## Technologies
+## Workflow
 
-Jenkins · Git · GitHub · Groovy · Ansible · Linux · HTML
+1. Maintain webpage source code in GitHub.
+2. Configure Jenkins to check out the repository.
+3. Define pipeline stages using a Groovy-based Jenkinsfile.
+4. Run Ansible tasks to configure the target Linux web server and deploy the webpage.
+5. Review Jenkins console output and verify the deployed webpage.
 
-## Architecture and workflow
+See the [deployment workflow diagram](./diagrams/deployment-workflow.md).
 
-1. **Source management:** Maintained webpage source code in a GitHub repository.
-2. **Pipeline setup:** Configured Jenkins and connected it to the GitHub source repository.
-3. **Pipeline scripting:** Used Groovy-based Jenkins pipeline syntax to define and execute workflow stages.
-4. **Automation:** Integrated Ansible tasks to automate deployment activities on the target environment.
-5. **Validation:** Reviewed Jenkins build status and console output and verified the deployed webpage.
+## Repository evidence and reference files
 
-## Implementation highlights
+- [Jenkins pipeline example](./Jenkinsfile.example)
+- [Ansible inventory template](./ansible/inventory.ini.example)
+- [Ansible deployment playbook](./ansible/deploy-web.yml)
+- [Sample webpage](./ansible/index.html)
 
-- Jenkins installation and initial configuration.
-- GitHub repository integration and source checkout.
-- Jenkins job and pipeline configuration.
-- Groovy scripting for pipeline stages and execution flow.
-- Ansible inventory and playbook-based deployment tasks.
-- Deployment validation and basic pipeline troubleshooting.
+> **Important:** The files in this folder are reference examples prepared to document the project. Replace the sample host, SSH user, Jenkins agent configuration, credentials, and environment-specific values before running them. These are not screenshots or captured logs from your original environment.
 
 ## Outcome
 
-Delivered an end-to-end automated webpage deployment workflow using Jenkins, GitHub, and Ansible, demonstrating source control integration, pipeline automation, and configuration management.
-
+Demonstrates GitHub source integration, Jenkins pipeline automation, Groovy scripting, Ansible configuration management, and automated webpage deployment.
