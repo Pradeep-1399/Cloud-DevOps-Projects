@@ -1,0 +1,20 @@
+---
+- name: Configure a Linux web server
+  hosts: web
+  become: true
+  tasks:
+    - name: Install Apache on Red Hat family systems
+      ansible.builtin.package:
+        name: httpd
+        state: present
+      when: ansible_os_family == "RedHat"
+    - name: Install Apache on Debian family systems
+      ansible.builtin.package:
+        name: apache2
+        state: present
+      when: ansible_os_family == "Debian"
+    - name: Ensure Apache is enabled and running
+      ansible.builtin.service:
+        name: "{{ 'httpd' if ansible_os_family == 'RedHat' else 'apache2' }}"
+        state: started
+        enabled: true
