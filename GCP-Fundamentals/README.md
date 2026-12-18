@@ -1,5 +1,9 @@
 # Google Cloud – Infrastructure and GKE Deployment
 
+## Architecture diagram
+
+See the [Google Cloud infrastructure diagram](./diagrams/gcp-infrastructure.md).
+
 ## Project overview
 
 Configured core Google Cloud resources and explored container deployment using Google Kubernetes Engine (GKE). The project covers cloud project setup, identity and access, networking, compute, storage, and monitoring.
