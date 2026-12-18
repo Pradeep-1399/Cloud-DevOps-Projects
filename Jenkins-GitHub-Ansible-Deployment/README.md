@@ -1,30 +1,31 @@
 # End-to-End Webpage Deployment Using Jenkins, GitHub & Ansible
 
-## Overview
+## Project overview
 
-This project documents an end-to-end webpage deployment workflow using Jenkins, GitHub, and Ansible.
+Implemented an automated webpage deployment workflow integrating GitHub, Jenkins, Groovy pipeline scripting, and Ansible. The workflow connects source-code version control with pipeline execution and automated deployment tasks.
 
-## Tools
+## Technologies
 
-- Jenkins for CI/CD orchestration
-- Git and GitHub for source-code version control
-- Groovy for Jenkins pipeline scripting
-- Ansible for deployment automation
+Jenkins · Git · GitHub · Groovy · Ansible · Linux · HTML
 
-## Workflow
+## Architecture and workflow
 
-1. Store webpage source code in GitHub.
-2. Use Jenkins to manage the pipeline and retrieve the source.
-3. Define pipeline stages using a Jenkinsfile and Groovy pipeline scripting.
-4. Integrate Ansible deployment tasks.
-5. Execute the workflow and review build output and console logs.
+1. **Source management:** Maintained webpage source code in a GitHub repository.
+2. **Pipeline setup:** Configured Jenkins and connected it to the GitHub source repository.
+3. **Pipeline scripting:** Used Groovy-based Jenkins pipeline syntax to define and execute workflow stages.
+4. **Automation:** Integrated Ansible tasks to automate deployment activities on the target environment.
+5. **Validation:** Reviewed Jenkins build status and console output and verified the deployed webpage.
 
-## Evidence to add
+## Implementation highlights
 
-- Actual Jenkinsfile
-- Ansible inventory and playbook (remove hostnames and secrets where necessary)
-- Sample webpage
-- Pipeline screenshots and successful deployment evidence
-- Notes on issues encountered and resolutions
+- Jenkins installation and initial configuration.
+- GitHub repository integration and source checkout.
+- Jenkins job and pipeline configuration.
+- Groovy scripting for pipeline stages and execution flow.
+- Ansible inventory and playbook-based deployment tasks.
+- Deployment validation and basic pipeline troubleshooting.
 
-Never upload credentials, private keys, tokens, or production secrets.
+## Outcome
+
+Delivered an end-to-end automated webpage deployment workflow using Jenkins, GitHub, and Ansible, demonstrating source control integration, pipeline automation, and configuration management.
+
