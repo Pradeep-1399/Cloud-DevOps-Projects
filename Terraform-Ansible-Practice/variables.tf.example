@@ -1,0 +1,20 @@
+variable "aws_region" {
+  description = "AWS region for the lab"
+  type        = string
+  default     = "ap-south-1"
+}
+variable "vpc_cidr" {
+  description = "CIDR range for the lab VPC"
+  type        = string
+  default     = "10.20.0.0/16"
+}
+variable "subnet_cidr" {
+  description = "CIDR range for the public subnet"
+  type        = string
+  default     = "10.20.1.0/24"
+}
+variable "allowed_http_cidrs" {
+  description = "CIDR ranges permitted to reach the sample HTTP service"
+  type        = list(string)
+  default     = ["0.0.0.0/0"]
+}
