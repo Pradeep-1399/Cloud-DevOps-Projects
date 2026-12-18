@@ -2,29 +2,30 @@
 
 ## Project overview
 
-Containerized a sample application and deployed it to Kubernetes on Amazon EKS. The project covers the container image workflow, Kubernetes workload resources, service exposure, application management, and deployment validation.
+Containerized a sample application and documented its deployment workflow to Kubernetes on Amazon EKS.
 
-## Technologies
+## Deployment architecture
 
-Docker · Amazon ECR · Amazon EKS · Kubernetes · kubectl · YAML
+See the [EKS deployment diagram](./diagrams/eks-deployment.md).
 
-## Implementation
+## Repository evidence and reference files
 
-1. Prepared the sample application and built a Docker image.
-2. Tagged the image and pushed it to Amazon Elastic Container Registry (ECR).
-3. Created and accessed the Amazon EKS cluster.
-4. Defined Kubernetes Deployment manifests to manage application Pods and replicas.
-5. Configured Kubernetes Services to provide application connectivity.
-6. Used ConfigMaps and Secrets for application configuration where required.
-7. Exposed the application using the configured service access method.
-8. Used kubectl to inspect resources, check rollout status, and troubleshoot deployment issues.
-9. Practised scaling and rolling updates and reviewed application health.
+- [Kubernetes Deployment manifest](./deployment.yaml) – sample Deployment with two replicas and HTTP health probes.
+- [Kubernetes Service manifest](./service.yaml) – LoadBalancer service exposing the application.
 
-## Kubernetes resources and concepts
+> **Important:** Replace the sample ECR image URI with the image built and pushed for your AWS account. Confirm the EKS cluster, IAM permissions, networking, and load-balancer prerequisites before applying. These are reference manifests, not screenshots or proof of a particular cluster execution.
 
-Pods · ReplicaSets · Deployments · Services · ConfigMaps · Secrets · Health Probes · Scaling · Rolling Updates
+## Validation commands
+
+```bash
+kubectl get nodes
+kubectl get deployments
+kubectl get pods -o wide
+kubectl get services
+kubectl rollout status deployment/sample-web
+kubectl describe deployment sample-web
+```
 
 ## Outcome
 
-Deployed a containerized application to a managed Kubernetes environment and applied core container orchestration and application management concepts.
-
+Documents a container-to-EKS deployment workflow using Docker, ECR, Kubernetes Deployments, Services, probes, and kubectl validation.
