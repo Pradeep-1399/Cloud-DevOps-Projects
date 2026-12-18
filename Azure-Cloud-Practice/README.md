@@ -1,5 +1,9 @@
 # Microsoft Azure – Infrastructure and Application Deployment
 
+## Architecture diagram
+
+See the [Azure infrastructure diagram](./diagrams/azure-infrastructure.md).
+
 ## Project overview
 
 Implemented a cloud infrastructure environment in Microsoft Azure, including resource organization, virtual networking, network security, virtual machine provisioning, application hosting, storage, and monitoring.
