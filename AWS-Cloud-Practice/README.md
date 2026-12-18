@@ -1,39 +1,38 @@
-# AWS – Highly Available Web Application Deployment
-
-## Architecture diagram
-
-See the [AWS web application architecture](./diagrams/aws-web-architecture.md).
+# AWS – Highly Available Web Application Architecture
 
 ## Project overview
 
-Designed and implemented a highly available web application infrastructure on AWS using a custom VPC, multi-AZ subnet architecture, EC2 instances, an Application Load Balancer, and Auto Scaling. Supporting services provide access control, storage, and monitoring.
+Designed a highly available web application infrastructure on Amazon Web Services using a custom VPC, multi-AZ subnet architecture, EC2 instances, an Application Load Balancer, and Auto Scaling. Supporting services provide identity and access management, object storage, and infrastructure monitoring.
+
+## Architecture
+
+See the [AWS web application architecture](./diagrams/aws-web-architecture.md).
 
 ## AWS services
 
 VPC · Public and private subnets · EC2 · Application Load Balancer · Auto Scaling Group · IAM · Security Groups · S3 · CloudWatch
 
-## Architecture
+## Solution design
 
 - A custom VPC provides an isolated network environment.
 - Public and private subnets organize resources across multiple Availability Zones.
-- EC2 instances host the sample web application.
+- EC2 instances provide the application compute layer.
 - An Application Load Balancer distributes incoming application traffic.
-- An Auto Scaling Group manages the EC2 fleet based on configured capacity and scaling policies.
-- IAM roles and security groups control access to AWS resources and network traffic.
+- An Auto Scaling Group manages application capacity based on configured scaling policies.
+- IAM roles and security groups define access permissions and network traffic controls.
 - S3 provides object storage, while CloudWatch supports metrics and monitoring.
 
-## Implementation
+## Implementation components
 
-1. Created the VPC and configured subnet networking across Availability Zones.
-2. Configured route tables and security groups for the required traffic paths.
-3. Provisioned EC2 instances and prepared the sample web application.
-4. Configured the Application Load Balancer and target group.
-5. Set up the Auto Scaling Group to manage application instances.
-6. Applied IAM permissions and connected S3 storage where required.
-7. Used CloudWatch to review infrastructure and application metrics.
-8. Validated application access through the load balancer endpoint.
+1. VPC and subnet design across Availability Zones.
+2. Route table and security group configuration.
+3. EC2 compute configuration for the web application.
+4. Application Load Balancer and target group design.
+5. Auto Scaling Group configuration for application capacity.
+6. IAM permissions and S3 storage integration.
+7. CloudWatch metrics and infrastructure monitoring.
+8. Application access validation through the load balancer endpoint.
 
-## Outcome
+## Project outcome
 
-Implemented an AWS web application architecture using core networking, compute, load balancing, scaling, identity, storage, and monitoring services.
-
+A scalable AWS web application architecture demonstrating cloud networking, compute, load balancing, automatic scaling, identity management, storage, and monitoring.
