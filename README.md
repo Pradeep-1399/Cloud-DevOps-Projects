@@ -37,3 +37,8 @@ Each project folder contains its objective, architecture or workflow, tools, imp
 
 ---
 Maintained as a technical project portfolio for Cloud, Linux, Networking, and DevOps roles.
+
+
+## Project evidence
+
+See the [project evidence guide](./evidence/README.md) for architecture diagrams, reference configurations, and a checklist of original screenshots to add.
